@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "name": "Hotel plaza central",
+    "country": "Colombia",
+    "city": "Bogotá",
+    "description": "Ubicado en el corazón de la ciudad",
+    "isActive": false,
+    "rooms": []
+  },
+  {
+    "id": "2",
+    "name": "Hotel distrito 21",
+    "country": "Colombia",
+    "city": "Sabaneta",
+    "description": "Ubicado por toda la avenida las vegas",
+    "isActive": true,
+    "rooms": []
+  }
+]
